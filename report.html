@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Технический экспресс-аудит сайта</title>
+<style>
+:root{--bg:#0b0f17;--card:#131a26;--bd:#222d40;--txt:#f1f5f9;--mut:#94a3b8;--acc:#38bdf8;--ok:#22c55e;--warn:#f59e0b;--hot:#ef4444}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--txt);font:14px/1.55 -apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif;padding:20px 14px 48px;max-width:640px;margin:0 auto}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;padding-bottom:12px;border-bottom:1px solid var(--bd)}
+.logo{font-size:12px;letter-spacing:1px;color:var(--acc);font-weight:700;text-transform:uppercase}
+.date{font-size:12px;color:var(--mut)}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:18px;margin-bottom:14px}
+h1{font-size:20px;margin-bottom:4px}
+.dom{color:var(--acc);font-size:14px;word-break:break-all}
+.score-box{display:flex;align-items:center;gap:16px;margin-top:16px;padding:14px;background:#0c111b;border-radius:10px;border:1px solid var(--bd)}
+.score-num{font-size:32px;font-weight:800;line-height:1}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:12px}
+.metric{background:#0c111b;border:1px solid var(--bd);border-radius:10px;padding:10px}
+.metric .k{font-size:11px;color:var(--mut)}
+.metric .v{font-size:15px;font-weight:700;margin-top:2px}
+.issue{padding:10px 12px;border-left:3px solid var(--warn);background:rgba(245,158,11,.08);border-radius:0 8px 8px 0;margin-top:8px;font-size:13px}
+.issue.crit{border-left-color:var(--hot);background:rgba(239,68,68,.1)}
+.cta{background:linear-gradient(135deg,#0f172a,#1e293b);border:1px solid #334155;border-radius:14px;padding:18px}
+.cta h2{font-size:16px;margin-bottom:8px}
+.cta ul{padding-left:18px;color:#cbd5e1;font-size:13px;margin-bottom:12px}
+.cta li{margin-bottom:5px}
+.note{font-size:12px;color:var(--mut);padding-top:10px;border-top:1px solid var(--bd)}
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="logo">Web Audit &amp; Monitor</div>
+  <div class="date" id="upd">—</div>
+</div>
+<div id="app"><div class="card">Загрузка результатов проверки...</div></div>
+
+<script>
+async function init() {
+  const params = new URLSearchParams(location.search);
+  const dom = (params.get("d") || "").toLowerCase().replace(/^https?:\/\//, "").replace(/\/.*$/, "");
+  const app = document.getElementById("app");
+  if (!dom) {
+    app.innerHTML = '<div class="card">Укажите домен сайта в параметре <b>?d=example.ru</b></div>';
+    return;
+  }
+  try {
+    const r = await fetch("audit.json?t=" + Date.now(), { cache: "no-store" });
+    const data = await r.json();
+    document.getElementById("upd").textContent = "Проверка: " + data.updated_at;
+    const s = (data.sites || []).find(x => x.domain.toLowerCase() === dom);
+    if (!s) {
+      app.innerHTML = `<div class="card">Отчёт по домену <b>${dom}</b> не найден в актуальном срезе.</div>`;
+      return;
+    }
+    const col = s.score <= 75 ? "var(--hot)" : (s.score < 95 ? "var(--warn)" : "var(--ok)");
+    const verdict = s.score <= 75
+      ? "Обнаружены критические факторы потери заявок и рекламного бюджета"
+      : (s.score < 95 ? "Есть технические и юридические точки роста" : "Базовые параметры в норме, рекомендуется контроль 24/7");
+
+    const issuesHtml = (s.issues && s.issues.length)
+      ? s.issues.map(i => `<div class="issue ${s.score <= 75 ? 'crit' : ''}">⚠️ ${i}</div>`).join("")
+      : '<div class="issue" style="border-left-color:var(--ok);background:rgba(34,197,94,.08)">✅ Критических ошибок при экспресс-проверке не зафиксировано.</div>';
+
+    app.innerHTML = `
+      <div class="card">
+        <h1>${s.name}</h1>
+        <div class="dom">${s.url}</div>
+        <div class="score-box">
+          <div class="score-num" style="color:${col}">${s.score}<span style="font-size:15px;color:var(--mut)">/100</span></div>
+          <div>
+            <div style="font-weight:700;font-size:14px">Индекс технической готовности</div>
+            <div style="font-size:12px;color:var(--mut)">${verdict}</div>
+          </div>
+        </div>
+        <div class="grid">
+          <div class="metric"><div class="k">Статус сервера</div><div class="v">HTTP ${s.status}</div></div>
+          <div class="metric"><div class="k">Скорость отклика</div><div class="v">${s.ms} мс</div></div>
+          <div class="metric"><div class="k">SSL-сертификат</div><div class="v">${s.ssl_days ?? "Ошибка"} ${typeof s.ssl_days === "number" ? "дн." : ""}</div></div>
+          <div class="metric"><div class="k">Форма / 152-ФЗ</div><div class="v">${s.has_form ? "Есть" : "Нет"} / ${s.has_privacy ? "Ок" : "Риск"}</div></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div style="font-weight:700;margin-bottom:6px">Выявленные замечания</div>
+        ${issuesHtml}
+      </div>
+
+      <div class="cta">
+        <h2>Что даёт круглосуточный мониторинг сайта</h2>
+        <ul>
+          <li>Проверка доступности сайта и корректности SSL каждые 30 минут с мгновенным уведомлением до того, как остановится реклама.</li>
+          <li>Контроль работоспособности форм заявок и соблюдения базовых требований 152-ФЗ на страницах сбора контактов.</li>
+          <li>Еженедельная сводка по скорости загрузки и стабильности работы ресурса.</li>
+        </ul>
+        <div class="note">Чтобы подключить тестовый мониторинг для <b>${s.domain}</b> или получить консультацию по устранению замечаний, просто ответьте на сообщение специалиста в мессенджере.</div>
+      </div>`;
+  } catch (e) {
+    app.innerHTML = '<div class="card">Не удалось загрузить данные аудита.</div>';
+  }
+}
+init();
+</script>
+</body>
+</html>
