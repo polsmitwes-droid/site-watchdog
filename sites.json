@@ -1,12 +1,23 @@
 [
-  {
-    "name": "DeDust Portal (тест SSL и формы)",
-    "url": "https://dedust.io",
-    "check_form": false
-  },
-  {
-    "name": "Example Test Site",
-    "url": "https://example.com",
-    "check_form": false
-  }
+  {"name": "BeautyMak", "url": "https://beautymak.ru/", "check_form": true},
+  {"name": "Cozy Studio", "url": "https://cozy-studio-salon.ru/", "check_form": true},
+  {"name": "Barbarossa Иваново", "url": "https://ivanovo.barbarossa.top/", "check_form": true},
+  {"name": "Big Bro Иваново", "url": "https://ivanovo.big-bro.pro/", "check_form": true},
+  {"name": "iZoom Photo", "url": "https://izoomphoto.ru/", "check_form": true},
+  {"name": "Be Stretch", "url": "https://be-stretch.online/", "check_form": true},
+  {"name": "Stretchli", "url": "https://stretchli.ru/", "check_form": true},
+  {"name": "Главдор 37", "url": "https://glavdor37.ru/", "check_form": true},
+  {"name": "Автошкола Нормандия", "url": "https://avtoshkola-normandia.ru/", "check_form": true},
+  {"name": "Дом ПДД Иваново", "url": "https://dompdd.ru/ivanovo", "check_form": true},
+  {"name": "Kiborg Group", "url": "https://kiborg.group/", "check_form": true},
+  {"name": "Двери ОТК", "url": "https://dveri-otk.ru/", "check_form": true},
+  {"name": "Аллея Дома", "url": "https://www.alleyadoma.ru/", "check_form": true},
+  {"name": "Потолочник 24 Иваново", "url": "https://ivanovo.potolochnik24.ru/", "check_form": true},
+  {"name": "ИвМаст", "url": "https://ivmast.ru/", "check_form": true},
+  {"name": "ЕвроДомСтрой 37", "url": "https://eurodomstroy37.ru/", "check_form": true},
+  {"name": "Рус-Букет", "url": "https://rus-buket.ru/", "check_form": true},
+  {"name": "Цветы Сезоны", "url": "https://cvety-sezony.ru/", "check_form": true},
+  {"name": "Клиника Стволыгина", "url": "https://stvolygin.com/", "check_form": true},
+  {"name": "СтомФормула", "url": "https://stomformula.com/", "check_form": true},
+  {"name": "Уборка 37", "url": "https://uborka37.com/", "check_form": true}
 ]
