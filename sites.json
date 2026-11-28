@@ -1,23 +1,157 @@
 [
-  {"name": "BeautyMak", "url": "https://beautymak.ru/", "check_form": true},
-  {"name": "Cozy Studio", "url": "https://cozy-studio-salon.ru/", "check_form": true},
-  {"name": "Barbarossa Иваново", "url": "https://ivanovo.barbarossa.top/", "check_form": true},
-  {"name": "Big Bro Иваново", "url": "https://ivanovo.big-bro.pro/", "check_form": true},
-  {"name": "iZoom Photo", "url": "https://izoomphoto.ru/", "check_form": true},
-  {"name": "Be Stretch", "url": "https://be-stretch.online/", "check_form": true},
-  {"name": "Stretchli", "url": "https://stretchli.ru/", "check_form": true},
-  {"name": "Главдор 37", "url": "https://glavdor37.ru/", "check_form": true},
-  {"name": "Автошкола Нормандия", "url": "https://avtoshkola-normandia.ru/", "check_form": true},
-  {"name": "Дом ПДД Иваново", "url": "https://dompdd.ru/ivanovo", "check_form": true},
-  {"name": "Kiborg Group", "url": "https://kiborg.group/", "check_form": true},
-  {"name": "Двери ОТК", "url": "https://dveri-otk.ru/", "check_form": true},
-  {"name": "Аллея Дома", "url": "https://www.alleyadoma.ru/", "check_form": true},
-  {"name": "Потолочник 24 Иваново", "url": "https://ivanovo.potolochnik24.ru/", "check_form": true},
-  {"name": "ИвМаст", "url": "https://ivmast.ru/", "check_form": true},
-  {"name": "ЕвроДомСтрой 37", "url": "https://eurodomstroy37.ru/", "check_form": true},
-  {"name": "Рус-Букет", "url": "https://rus-buket.ru/", "check_form": true},
-  {"name": "Цветы Сезоны", "url": "https://cvety-sezony.ru/", "check_form": true},
-  {"name": "Клиника Стволыгина", "url": "https://stvolygin.com/", "check_form": true},
-  {"name": "СтомФормула", "url": "https://stomformula.com/", "check_form": true},
-  {"name": "Уборка 37", "url": "https://uborka37.com/", "check_form": true}
+  {
+    "name": "BeautyMak",
+    "url": "https://beautymak.ru/",
+    "check_form": true
+  },
+  {
+    "name": "Cozy Studio",
+    "url": "https://cozy-studio-salon.ru/",
+    "check_form": true
+  },
+  {
+    "name": "Barbarossa Иваново",
+    "url": "https://ivanovo.barbarossa.top/",
+    "check_form": true
+  },
+  {
+    "name": "Big Bro Иваново",
+    "url": "https://ivanovo.big-bro.pro/",
+    "check_form": true
+  },
+  {
+    "name": "iZoom Photo",
+    "url": "https://izoomphoto.ru/",
+    "check_form": true
+  },
+  {
+    "name": "Be Stretch",
+    "url": "https://be-stretch.online/",
+    "check_form": true
+  },
+  {
+    "name": "Stretchli",
+    "url": "https://stretchli.ru/",
+    "check_form": true
+  },
+  {
+    "name": "Главдор 37",
+    "url": "https://glavdor37.ru/",
+    "check_form": true
+  },
+  {
+    "name": "Автошкола Нормандия",
+    "url": "https://avtoshkola-normandia.ru/",
+    "check_form": true
+  },
+  {
+    "name": "Дом ПДД Иваново",
+    "url": "https://dompdd.ru/ivanovo",
+    "check_form": true
+  },
+  {
+    "name": "Kiborg Group",
+    "url": "https://kiborg.group/",
+    "check_form": true
+  },
+  {
+    "name": "Двери ОТК",
+    "url": "https://dveri-otk.ru/",
+    "check_form": true
+  },
+  {
+    "name": "Аллея Дома",
+    "url": "https://www.alleyadoma.ru/",
+    "check_form": true
+  },
+  {
+    "name": "Потолочник 24 Иваново",
+    "url": "https://ivanovo.potolochnik24.ru/",
+    "check_form": true
+  },
+  {
+    "name": "ИвМаст",
+    "url": "https://ivmast.ru/",
+    "check_form": true
+  },
+  {
+    "name": "ЕвроДомСтрой 37",
+    "url": "https://eurodomstroy37.ru/",
+    "check_form": true
+  },
+  {
+    "name": "Рус-Букет",
+    "url": "https://rus-buket.ru/",
+    "check_form": true
+  },
+  {
+    "name": "Цветы Сезоны",
+    "url": "https://cvety-sezony.ru/",
+    "check_form": true
+  },
+  {
+    "name": "Клиника Стволыгина",
+    "url": "https://stvolygin.com/",
+    "check_form": true
+  },
+  {
+    "name": "СтомФормула",
+    "url": "https://stomformula.com/",
+    "check_form": true
+  },
+  {
+    "name": "Уборка 37",
+    "url": "https://uborka37.com/",
+    "check_form": true
+  },
+  {
+    "name": "ШИНСЕРВИС - интернет-магазин шин, дисков и",
+    "url": "https://ivanovo.shinservice.ru/",
+    "check_form": true
+  },
+  {
+    "name": "MNC Service — автосервис в Иваново | ремон",
+    "url": "https://mnc101.ru/",
+    "check_form": true
+  },
+  {
+    "name": "Автосервис «А-Бренд» в Иваново – ремонт и ",
+    "url": "https://autoservis37.ru/",
+    "check_form": true
+  },
+  {
+    "name": "Шины, диски, шиномонтаж в Иванове | IVANOV",
+    "url": "https://ivanovo.kolobox.ru/",
+    "check_form": true
+  },
+  {
+    "name": "Все Сервисы — Сервисы онлайн",
+    "url": "https://vsesrv.ru/",
+    "check_form": true
+  },
+  {
+    "name": "\"AutoMotors\" — автосервис в Иваново. Цены ",
+    "url": "https://avtomotors37.ru/",
+    "check_form": true
+  },
+  {
+    "name": "Автосервис в Иваново — ремонт и обслуживан",
+    "url": "https://automotors37.ru/",
+    "check_form": true
+  },
+  {
+    "name": "Запись к врачу на прием по телефону в инте",
+    "url": "https://meddoclab.ru/",
+    "check_form": true
+  },
+  {
+    "name": "Стоматологический центр «КРАНЭКС» - зубная",
+    "url": "https://kraneksstom.ru/",
+    "check_form": true
+  },
+  {
+    "name": "32top — записаться на прием к стоматологу ",
+    "url": "https://www.32top.ru/",
+    "check_form": true
+  }
 ]
