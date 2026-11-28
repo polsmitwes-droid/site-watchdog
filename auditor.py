@@ -30,12 +30,38 @@ def send_tg(text: str) -> None:
     except Exception as e:
         print(f"[TG ERR] {e}")
 
-def build_pitch_fallback(item: dict) -> str:
-    issues_txt = "; ".join(item["issues"]) if item["issues"] else "критических сбоев не найдено, но отправка заявок с сайта не контролируется 24/7"
+def extract_contacts(html: str) -> dict:
+    tg_match = re.findall(r"https?://(?:t\.me|telegram\.me)/([a-zA-Z0-9_]{4,32})", html, re.I)
+    tg_clean = [u for u in tg_match if u.lower() not in ("share", "joinchat", "s", "addstickers")]
+
+    wa_match = re.findall(r"https?://(?:wa\.me|api\.whatsapp\.com/send\?phone=)(\d{10,15})", html, re.I)
+    vk_match = re.findall(r"https?://vk\.com/([a-zA-Z0-9_.]{3,40})", html, re.I)
+    vk_clean = [u for u in vk_match if u.lower() not in ("share.php", "widget_community.php", "video", "photo")]
+
+    emails = re.findall(r"[a-zA-Z0-9_.+-]+@[a-zA-Z0-9-]+\.[a-zA-Z0-9-.]+", html)
+    emails_clean = [e for e in emails if not e.lower().endswith((".png", ".jpg", ".jpeg", ".svg", ".webp", ".css", ".js", "sentry.io", "example.com"))]
+
+    phones = re.findall(r"(?:\+7|8)[\s\-\(]*\d{3}[\s\-\)]*\d{3}[\s\-]*\d{2}[\s\-]*\d{2}", html)
+    phone_norm = ""
+    if phones:
+        digits = re.sub(r"\D", "", phones[0])
+        if len(digits) == 11:
+            phone_norm = "+7" + digits[1:]
+
+    return {
+        "tg": f"https://t.me/{tg_clean[0]}" if tg_clean else "",
+        "wa": f"https://wa.me/{wa_match[0]}" if wa_match else "",
+        "vk": f"https://vk.com/{vk_clean[0]}" if vk_clean else "",
+        "email": emails_clean[0] if emails_clean else "",
+        "phone": phone_norm
+    }
+
+def build_pitch(item: dict) -> str:
+    issues_txt = "; ".join(item["issues"]) if item["issues"] else "риск тихого отвала формы заявок без уведомлений"
     return (
-        f"Здравствуйте! Проверил работу вашего сайта {item['domain']}: {issues_txt}. "
-        f"Из-за таких сбоев рекламный бюджет уходит впустую, а клиенты не могут оставить заявку. "
-        f"Могу подключить автоматический контроль доступности, SSL и форм заявок каждые 30 минут с мгновенными оповещениями."
+        f"Добрый день! Заметил на вашем сайте {item['domain']} технический нюанс: {issues_txt}. "
+        f"Из-за этого часть обращений клиентов с рекламы может теряться или попадать под штрафы. "
+        f"Подскажите, кому можно коротко скинуть скрин и детали проверки?"
     )
 
 def audit_site(site: dict) -> dict:
@@ -51,7 +77,7 @@ def audit_site(site: dict) -> dict:
         req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0 Safari/537.36"})
         with urllib.request.urlopen(req, timeout=12, context=ctx) as resp:
             status = resp.getcode()
-            html = resp.read(200_000).decode("utf-8", errors="ignore")
+            html = resp.read(250_000).decode("utf-8", errors="ignore")
     except urllib.error.HTTPError as e:
         status = e.code
         err = f"HTTP {e.code}"
@@ -61,6 +87,8 @@ def audit_site(site: dict) -> dict:
     ms = int((time.monotonic() - t0) * 1000)
     has_form = bool(re.search(r"<form\b|type=[\"']?(tel|email)[\"']?|t-form|b24-form|marquiz|amoforms|envybox", html, re.I))
     has_viewport = bool(re.search(r"name=[\"']?viewport[\"']?", html, re.I))
+    has_privacy = bool(re.search(r"политик[аиу]\s+конфиденциальност|персональн\w+\s+данн|152-?фз|privacy", html, re.I))
+    contacts = extract_contacts(html) if status == 200 else {"tg": "", "wa": "", "vk": "", "email": "", "phone": ""}
 
     issues = []
     score = 100
@@ -82,6 +110,9 @@ def audit_site(site: dict) -> dict:
     if status == 200 and not has_form:
         issues.append("на главной не найдена форма захвата заявок")
         score -= 15
+    if status == 200 and has_form and not has_privacy:
+        issues.append("форма заявок без политики ПДн (риск по 152-ФЗ)")
+        score -= 20
     if status == 200 and not has_viewport:
         issues.append("нет мобильной адаптации (viewport)")
         score -= 10
@@ -101,12 +132,14 @@ def audit_site(site: dict) -> dict:
         "ms": ms,
         "ssl_days": ssl_days if ssl_days is not None else ("РФ" if ssl_state == "ru_ca" else None),
         "has_form": has_form,
+        "has_privacy": has_privacy,
         "has_viewport": has_viewport,
+        "contacts": contacts,
         "score": score,
         "lead_tier": lead_tier,
         "issues": issues
     }
-    res["pitch"] = build_pitch_fallback(res)
+    res["pitch"] = build_pitch(res)
     return res
 
 def main() -> None:
@@ -140,7 +173,9 @@ def main() -> None:
     if new_hot and prev_tiers:
         lines = [f"🎯 <b>Новые B2B-лиды (+{len(new_hot)}, всего HOT: {report['hot_leads']}):</b>"]
         for item in new_hot[:4]:
-            lines.append(f"\n• <b>{item['name']}</b> ({item['domain']}) — {item['score']}/100\nПроблема: {', '.join(item['issues'])}\n<i>{item['pitch']}</i>")
+            c = item["contacts"]
+            c_str = " | ".join(v for v in [c["tg"], c["wa"], c["phone"], c["email"]] if v) or "контакты на сайте"
+            lines.append(f"\n• <b>{item['name']}</b> ({item['domain']}) — {item['score']}/100\nПроблема: {', '.join(item['issues'])}\nСвязь: {c_str}")
         send_tg("\n".join(lines))
 
 if __name__ == "__main__":
