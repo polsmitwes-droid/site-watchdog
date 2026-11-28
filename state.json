@@ -95,8 +95,8 @@
     "ssl_warn_date": ""
   },
   "https://uborka37.com/": {
-    "ok": true,
-    "down_since": null,
+    "ok": false,
+    "down_since": 1795878743,
     "ssl_warn_date": "2026-11-28"
   },
   "https://ivanovo.shinservice.ru/": {
