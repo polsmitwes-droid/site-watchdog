@@ -114,7 +114,11 @@ def audit_site(site: dict) -> dict:
         score -= 10
 
     score = max(0, score)
-    lead_tier = "HOT" if score <= 75 else ("WARM" if score < 95 else "OK")
+    if status == 0:
+        lead_tier = "DEAD"
+        issues = ["домен не отвечает (возможно, компания переехала на новый сайт или закрылась)"]
+    else:
+        lead_tier = "HOT" if score <= 75 else ("WARM" if score < 95 else "OK")
     res = {
         "name": site.get("name", domain),
         "domain": domain,
@@ -144,7 +148,8 @@ def main() -> None:
 
     sites = json.loads(sites_file.read_text(encoding="utf-8"))
     results = [audit_site(s) for s in sites]
-    results.sort(key=lambda x: x["score"])
+    order = {"HOT": 0, "WARM": 1, "OK": 2, "DEAD": 3}
+    results.sort(key=lambda x: (order.get(x["lead_tier"], 9), x["score"]))
 
     new_hot = [r for r in results if r["lead_tier"] == "HOT" and prev_tiers.get(r["url"]) != "HOT"]
     report = {
