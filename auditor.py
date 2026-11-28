@@ -1,11 +1,12 @@
 import json, os, re, socket, ssl, time, urllib.error, urllib.parse, urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from pathlib import Path
 
 def check_ssl(hostname: str) -> tuple[int | None, str]:
     try:
         ctx = ssl.create_default_context()
-        with socket.create_connection((hostname, 443), timeout=8) as sock:
+        with socket.create_connection((hostname, 443), timeout=7) as sock:
             with ctx.wrap_socket(sock, server_hostname=hostname) as ssock:
                 cert = ssock.getpeercert()
                 exp = datetime.strptime(cert["notAfter"], "%b %d %H:%M:%S %Y %Z").replace(tzinfo=timezone.utc)
@@ -29,34 +30,6 @@ def send_tg(text: str) -> None:
     except Exception as e:
         print(f"[TG ERR] {e}")
 
-def build_pitch_llm(item: dict) -> str | None:
-    key = os.environ.get("LLM_API_KEY", "").strip()
-    if not key:
-        return None
-    prompt = (
-        "Ты — технический аудитор веб-сайтов для малого бизнеса в РФ. Напиши короткое, вежливое и конкретное сообщение "
-        "владельцу сайта (3-4 предложения, без воды) о найденной проблеме, из-за которой он теряет заявки, "
-        "и предложи подключить автоматический круглосуточный контроль сайта и форм заявок.\n"
-        f"Данные аудита: {json.dumps(item, ensure_ascii=False)}"
-    )
-    payload = {
-        "model": "openai/gpt-oss-120b",
-        "messages": [{"role": "user", "content": prompt}],
-        "temperature": 0.4,
-        "max_tokens": 350,
-        "reasoning_effort": "low"
-    }
-    req = urllib.request.Request(
-        "https://api.groq.com/openai/v1/chat/completions",
-        data=json.dumps(payload).encode(),
-        headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json", "User-Agent": "B2BAuditor/2.1"}
-    )
-    try:
-        with urllib.request.urlopen(req, timeout=25) as resp:
-            return json.loads(resp.read().decode())["choices"][0]["message"]["content"].strip()
-    except Exception:
-        return None
-
 def build_pitch_fallback(item: dict) -> str:
     issues_txt = "; ".join(item["issues"]) if item["issues"] else "критических сбоев не найдено, но отправка заявок с сайта не контролируется 24/7"
     return (
@@ -76,9 +49,9 @@ def audit_site(site: dict) -> dict:
     ctx = ssl._create_unverified_context() if ssl_state == "ru_ca" else None
     try:
         req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0 Safari/537.36"})
-        with urllib.request.urlopen(req, timeout=15, context=ctx) as resp:
+        with urllib.request.urlopen(req, timeout=12, context=ctx) as resp:
             status = resp.getcode()
-            html = resp.read(250_000).decode("utf-8", errors="ignore")
+            html = resp.read(200_000).decode("utf-8", errors="ignore")
     except urllib.error.HTTPError as e:
         status = e.code
         err = f"HTTP {e.code}"
@@ -119,6 +92,7 @@ def audit_site(site: dict) -> dict:
         issues = ["домен не отвечает (возможно, компания переехала на новый сайт или закрылась)"]
     else:
         lead_tier = "HOT" if score <= 75 else ("WARM" if score < 95 else "OK")
+
     res = {
         "name": site.get("name", domain),
         "domain": domain,
@@ -132,7 +106,7 @@ def audit_site(site: dict) -> dict:
         "lead_tier": lead_tier,
         "issues": issues
     }
-    res["pitch"] = build_pitch_llm(res) or build_pitch_fallback(res)
+    res["pitch"] = build_pitch_fallback(res)
     return res
 
 def main() -> None:
@@ -147,7 +121,9 @@ def main() -> None:
             pass
 
     sites = json.loads(sites_file.read_text(encoding="utf-8"))
-    results = [audit_site(s) for s in sites]
+    with ThreadPoolExecutor(max_workers=20) as pool:
+        results = list(pool.map(audit_site, sites))
+
     order = {"HOT": 0, "WARM": 1, "OK": 2, "DEAD": 3}
     results.sort(key=lambda x: (order.get(x["lead_tier"], 9), x["score"]))
 
@@ -162,8 +138,8 @@ def main() -> None:
     print(f"Audited {len(results)} sites | HOT leads: {report['hot_leads']} | New HOT: {len(new_hot)}")
 
     if new_hot and prev_tiers:
-        lines = [f"🎯 <b>Новые B2B-лиды ({len(new_hot)}):</b>"]
-        for item in new_hot[:3]:
+        lines = [f"🎯 <b>Новые B2B-лиды (+{len(new_hot)}, всего HOT: {report['hot_leads']}):</b>"]
+        for item in new_hot[:4]:
             lines.append(f"\n• <b>{item['name']}</b> ({item['domain']}) — {item['score']}/100\nПроблема: {', '.join(item['issues'])}\n<i>{item['pitch']}</i>")
         send_tg("\n".join(lines))
 
