@@ -2,16 +2,20 @@ import json, os, re, socket, ssl, time, urllib.error, urllib.parse, urllib.reque
 from datetime import datetime, timezone
 from pathlib import Path
 
-def check_ssl_days(hostname: str) -> int | None:
+def check_ssl_days(hostname: str) -> tuple[int | None, str]:
     try:
         ctx = ssl.create_default_context()
         with socket.create_connection((hostname, 443), timeout=8) as sock:
             with ctx.wrap_socket(sock, server_hostname=hostname) as ssock:
                 cert = ssock.getpeercert()
                 exp = datetime.strptime(cert["notAfter"], "%b %d %H:%M:%S %Y %Z").replace(tzinfo=timezone.utc)
-                return (exp - datetime.now(timezone.utc)).days
+                return (exp - datetime.now(timezone.utc)).days, "ok"
+    except ssl.SSLCertVerificationError as e:
+        if "self-signed" in str(e).lower() or "unable to get local issuer" in str(e).lower():
+            return None, "ru_ca"
+        return None, "ssl_err"
     except Exception:
-        return None
+        return None, "conn_err" 
 
 def build_pitch_llm(item: dict) -> str | None:
     key = os.environ.get("LLM_API_KEY", "").strip()
@@ -67,20 +71,23 @@ def audit_site(site: dict) -> dict:
         err = str(e)[:80]
 
     ms = int((time.monotonic() - t0) * 1000)
-    ssl_days = check_ssl_days(domain.split(":")[0]) if parsed.scheme == "https" else None
+    ssl_days, ssl_state = check_ssl_days(domain.split(":")[0]) if parsed.scheme == "https" else (None, "http")
 
     has_form = bool(re.search(r"<form\b|type=[\"']?(tel|email)[\"']?|t-form|b24-form|marquiz", html, re.I))
     has_viewport = bool(re.search(r"name=[\"']?viewport[\"']?", html, re.I))
 
     issues = []
     score = 100
-    if status != 200:
+    if status == 0 and ssl_state == "ru_ca":
+        issues.append("сертификат Минцифры РФ (нужна проверка из РФ)")
+        score -= 15
+    elif status != 200:
         issues.append(f"сайт недоступен ({err or status})")
         score -= 55
     if ms > 2500:
         issues.append(f"медленная загрузка ({ms} мс)")
         score -= 15
-    if ssl_days is None and parsed.scheme == "https":
+    if ssl_days is None and parsed.scheme == "https" and ssl_state == "ssl_err":
         issues.append("ошибка SSL-сертификата")
         score -= 30
     elif ssl_days is not None and ssl_days < 14:
