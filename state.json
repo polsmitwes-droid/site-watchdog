@@ -15,13 +15,13 @@
     "ssl_warn_date": ""
   },
   "https://izoomphoto.ru/": {
-    "ok": true,
-    "down_since": null,
+    "ok": false,
+    "down_since": 1795903890,
     "ssl_warn_date": ""
   },
   "https://be-stretch.online/": {
-    "ok": true,
-    "down_since": null,
+    "ok": false,
+    "down_since": 1795903890,
     "ssl_warn_date": ""
   },
   "https://stretchli.ru/": {
