@@ -1,12 +1,157 @@
 {
-  "https://dedust.io": {
+  "https://beautymak.ru/": {
+    "ok": false,
+    "down_since": 1795867828,
+    "ssl_warn_date": ""
+  },
+  "https://cozy-studio-salon.ru/": {
+    "ok": false,
+    "down_since": 1795867828,
+    "ssl_warn_date": ""
+  },
+  "https://ivanovo.barbarossa.top/": {
+    "ok": false,
+    "down_since": 1795867828,
+    "ssl_warn_date": ""
+  },
+  "https://ivanovo.big-bro.pro/": {
     "ok": true,
     "down_since": null,
     "ssl_warn_date": ""
   },
-  "https://example.com": {
+  "https://izoomphoto.ru/": {
     "ok": true,
     "down_since": null,
+    "ssl_warn_date": ""
+  },
+  "https://be-stretch.online/": {
+    "ok": true,
+    "down_since": null,
+    "ssl_warn_date": ""
+  },
+  "https://stretchli.ru/": {
+    "ok": false,
+    "down_since": 1795867828,
+    "ssl_warn_date": ""
+  },
+  "https://glavdor37.ru/": {
+    "ok": true,
+    "down_since": null,
+    "ssl_warn_date": ""
+  },
+  "https://avtoshkola-normandia.ru/": {
+    "ok": true,
+    "down_since": null,
+    "ssl_warn_date": ""
+  },
+  "https://dompdd.ru/ivanovo": {
+    "ok": false,
+    "down_since": 1795867828,
+    "ssl_warn_date": ""
+  },
+  "https://kiborg.group/": {
+    "ok": true,
+    "down_since": null,
+    "ssl_warn_date": ""
+  },
+  "https://dveri-otk.ru/": {
+    "ok": true,
+    "down_since": null,
+    "ssl_warn_date": ""
+  },
+  "https://www.alleyadoma.ru/": {
+    "ok": true,
+    "down_since": null,
+    "ssl_warn_date": "2026-11-28"
+  },
+  "https://ivanovo.potolochnik24.ru/": {
+    "ok": true,
+    "down_since": null,
+    "ssl_warn_date": ""
+  },
+  "https://ivmast.ru/": {
+    "ok": false,
+    "down_since": 1795867828,
+    "ssl_warn_date": ""
+  },
+  "https://eurodomstroy37.ru/": {
+    "ok": true,
+    "down_since": null,
+    "ssl_warn_date": ""
+  },
+  "https://rus-buket.ru/": {
+    "ok": false,
+    "down_since": 1795867828,
+    "ssl_warn_date": ""
+  },
+  "https://cvety-sezony.ru/": {
+    "ok": true,
+    "down_since": null,
+    "ssl_warn_date": ""
+  },
+  "https://stvolygin.com/": {
+    "ok": false,
+    "down_since": 1795867828,
+    "ssl_warn_date": ""
+  },
+  "https://stomformula.com/": {
+    "ok": false,
+    "down_since": 1795867828,
+    "ssl_warn_date": ""
+  },
+  "https://uborka37.com/": {
+    "ok": true,
+    "down_since": null,
+    "ssl_warn_date": "2026-11-28"
+  },
+  "https://ivanovo.shinservice.ru/": {
+    "ok": false,
+    "down_since": 1795867828,
+    "ssl_warn_date": ""
+  },
+  "https://mnc101.ru/": {
+    "ok": false,
+    "down_since": 1795867828,
+    "ssl_warn_date": ""
+  },
+  "https://autoservis37.ru/": {
+    "ok": false,
+    "down_since": 1795867828,
+    "ssl_warn_date": ""
+  },
+  "https://ivanovo.kolobox.ru/": {
+    "ok": true,
+    "down_since": null,
+    "ssl_warn_date": ""
+  },
+  "https://vsesrv.ru/": {
+    "ok": true,
+    "down_since": null,
+    "ssl_warn_date": ""
+  },
+  "https://avtomotors37.ru/": {
+    "ok": true,
+    "down_since": null,
+    "ssl_warn_date": ""
+  },
+  "https://automotors37.ru/": {
+    "ok": false,
+    "down_since": 1795867828,
+    "ssl_warn_date": ""
+  },
+  "https://meddoclab.ru/": {
+    "ok": true,
+    "down_since": null,
+    "ssl_warn_date": ""
+  },
+  "https://kraneksstom.ru/": {
+    "ok": true,
+    "down_since": null,
+    "ssl_warn_date": ""
+  },
+  "https://www.32top.ru/": {
+    "ok": false,
+    "down_since": 1795867828,
     "ssl_warn_date": ""
   }
 }
