@@ -1,0 +1,25 @@
+{
+  "updated_at": "2026-11-28 10:22 UTC",
+  "sites": [
+    {
+      "name": "DeDust Portal (тест SSL и формы)",
+      "url": "https://dedust.io",
+      "check_form": false,
+      "ok": true,
+      "code": 200,
+      "ms": 2486,
+      "ssl_days": 89,
+      "reason": "OK"
+    },
+    {
+      "name": "Example Test Site",
+      "url": "https://example.com",
+      "check_form": false,
+      "ok": true,
+      "code": 200,
+      "ms": 1500,
+      "ssl_days": 86,
+      "reason": "OK"
+    }
+  ]
+}

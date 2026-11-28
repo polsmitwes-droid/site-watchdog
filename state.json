@@ -1,0 +1,12 @@
+{
+  "https://dedust.io": {
+    "ok": true,
+    "down_since": null,
+    "ssl_warn_date": ""
+  },
+  "https://example.com": {
+    "ok": true,
+    "down_since": null,
+    "ssl_warn_date": ""
+  }
+}

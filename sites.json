@@ -1,0 +1,12 @@
+[
+  {
+    "name": "DeDust Portal (тест SSL и формы)",
+    "url": "https://dedust.io",
+    "check_form": false
+  },
+  {
+    "name": "Example Test Site",
+    "url": "https://example.com",
+    "check_form": false
+  }
+]
