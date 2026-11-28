@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28 10:22 UTC",
+  "updated_at": "2026-11-28 10:24 UTC",
   "sites": [
     {
       "name": "DeDust Portal (тест SSL и формы)",
@@ -7,7 +7,7 @@
       "check_form": false,
       "ok": true,
       "code": 200,
-      "ms": 2486,
+      "ms": 334,
       "ssl_days": 89,
       "reason": "OK"
     },
@@ -17,7 +17,7 @@
       "check_form": false,
       "ok": true,
       "code": 200,
-      "ms": 1500,
+      "ms": 53,
       "ssl_days": 86,
       "reason": "OK"
     }
