@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28 12:10 UTC",
+  "updated_at": "2026-11-28 13:29 UTC",
   "sites": [
     {
       "name": "BeautyMak",
@@ -7,17 +7,7 @@
       "check_form": true,
       "ok": false,
       "code": 0,
-      "ms": 298,
-      "ssl_days": null,
-      "reason": "<urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "name": "Cozy Studio",
-      "url": "https://cozy-studio-salon.ru/",
-      "check_form": true,
-      "ok": false,
-      "code": 0,
-      "ms": 246,
+      "ms": 170,
       "ssl_days": null,
       "reason": "<urlopen error [Errno -2] Name or service not known>"
     },
@@ -27,7 +17,7 @@
       "check_form": true,
       "ok": false,
       "code": 200,
-      "ms": 2251,
+      "ms": 1744,
       "ssl_days": 68,
       "reason": "Форма заявки (<form>) не найдена"
     },
@@ -37,7 +27,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 1498,
+      "ms": 1127,
       "ssl_days": 96,
       "reason": "OK"
     },
@@ -47,7 +37,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 1812,
+      "ms": 1459,
       "ssl_days": 65,
       "reason": "OK"
     },
@@ -57,7 +47,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 1307,
+      "ms": 1404,
       "ssl_days": 25,
       "reason": "OK"
     },
@@ -67,7 +57,7 @@
       "check_form": true,
       "ok": false,
       "code": 200,
-      "ms": 1489,
+      "ms": 1502,
       "ssl_days": 20,
       "reason": "Форма заявки (<form>) не найдена"
     },
@@ -77,7 +67,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 2087,
+      "ms": 1645,
       "ssl_days": 58,
       "reason": "OK"
     },
@@ -87,7 +77,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 2014,
+      "ms": 1514,
       "ssl_days": 79,
       "reason": "OK"
     },
@@ -97,7 +87,7 @@
       "check_form": true,
       "ok": false,
       "code": 200,
-      "ms": 2080,
+      "ms": 1791,
       "ssl_days": 74,
       "reason": "Форма заявки (<form>) не найдена"
     },
@@ -107,8 +97,8 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 1711,
-      "ssl_days": 73,
+      "ms": 1525,
+      "ssl_days": 72,
       "reason": "OK"
     },
     {
@@ -117,7 +107,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 2030,
+      "ms": 1332,
       "ssl_days": 43,
       "reason": "OK"
     },
@@ -127,8 +117,8 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 2773,
-      "ssl_days": 12,
+      "ms": 2449,
+      "ssl_days": 89,
       "reason": "OK"
     },
     {
@@ -137,7 +127,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 1424,
+      "ms": 1152,
       "ssl_days": 70,
       "reason": "OK"
     },
@@ -147,7 +137,7 @@
       "check_form": true,
       "ok": false,
       "code": 200,
-      "ms": 2079,
+      "ms": 2439,
       "ssl_days": 74,
       "reason": "Форма заявки (<form>) не найдена"
     },
@@ -157,7 +147,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 1403,
+      "ms": 1704,
       "ssl_days": 24,
       "reason": "OK"
     },
@@ -167,7 +157,7 @@
       "check_form": true,
       "ok": false,
       "code": 200,
-      "ms": 2230,
+      "ms": 1528,
       "ssl_days": 131,
       "reason": "Форма заявки (<form>) не найдена"
     },
@@ -177,7 +167,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 1541,
+      "ms": 1606,
       "ssl_days": 42,
       "reason": "OK"
     },
@@ -187,8 +177,8 @@
       "check_form": true,
       "ok": false,
       "code": 200,
-      "ms": 1604,
-      "ssl_days": 39,
+      "ms": 1168,
+      "ssl_days": 38,
       "reason": "Форма заявки (<form>) не найдена"
     },
     {
@@ -197,7 +187,7 @@
       "check_form": true,
       "ok": false,
       "code": 200,
-      "ms": 2969,
+      "ms": 1722,
       "ssl_days": 70,
       "reason": "Форма заявки (<form>) не найдена"
     },
@@ -207,7 +197,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 1971,
+      "ms": 1394,
       "ssl_days": 11,
       "reason": "OK"
     },
@@ -215,11 +205,11 @@
       "name": "ШИНСЕРВИС - интернет-магазин шин, дисков и",
       "url": "https://ivanovo.shinservice.ru/",
       "check_form": true,
-      "ok": false,
-      "code": 0,
-      "ms": 3368,
-      "ssl_days": 75,
-      "reason": "HTTP Error 468: "
+      "ok": true,
+      "code": 200,
+      "ms": 4553,
+      "ssl_days": 74,
+      "reason": "OK"
     },
     {
       "name": "MNC Service — автосервис в Иваново | ремон",
@@ -227,7 +217,7 @@
       "check_form": true,
       "ok": false,
       "code": 200,
-      "ms": 1512,
+      "ms": 1261,
       "ssl_days": 83,
       "reason": "Форма заявки (<form>) не найдена"
     },
@@ -237,7 +227,7 @@
       "check_form": true,
       "ok": false,
       "code": 0,
-      "ms": 1138,
+      "ms": 997,
       "ssl_days": 77,
       "reason": "HTTP Error 429: Too Many Requests"
     },
@@ -247,7 +237,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 3173,
+      "ms": 1550,
       "ssl_days": 101,
       "reason": "OK"
     },
@@ -257,7 +247,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 1991,
+      "ms": 1824,
       "ssl_days": 71,
       "reason": "OK"
     },
@@ -267,7 +257,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 1717,
+      "ms": 1117,
       "ssl_days": 32,
       "reason": "OK"
     },
@@ -276,10 +266,10 @@
       "url": "https://automotors37.ru/",
       "check_form": true,
       "ok": false,
-      "code": 200,
-      "ms": 1824,
+      "code": 0,
+      "ms": 16079,
       "ssl_days": 82,
-      "reason": "Форма заявки (<form>) не найдена"
+      "reason": "The read operation timed out"
     },
     {
       "name": "Запись к врачу на прием по телефону в инте",
@@ -287,7 +277,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 1294,
+      "ms": 1123,
       "ssl_days": 85,
       "reason": "OK"
     },
@@ -297,7 +287,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 1964,
+      "ms": 1447,
       "ssl_days": 79,
       "reason": "OK"
     },
@@ -307,9 +297,89 @@
       "check_form": true,
       "ok": false,
       "code": 200,
-      "ms": 2142,
+      "ms": 1923,
       "ssl_days": 36,
       "reason": "Форма заявки (<form>) не найдена"
+    },
+    {
+      "name": "Двери в Ярославле - входные и межкомнатные двери",
+      "url": "https://yaroslavl.dveripark.ru/",
+      "check_form": true,
+      "ok": true,
+      "code": 200,
+      "ms": 976,
+      "ssl_days": 193,
+      "reason": "OK"
+    },
+    {
+      "name": "Межкомнатные двери купить в Ярославле с установк",
+      "url": "https://yaroslavl.aurum-doors.ru/",
+      "check_form": true,
+      "ok": true,
+      "code": 200,
+      "ms": 1094,
+      "ssl_days": 84,
+      "reason": "OK"
+    },
+    {
+      "name": "«Двери & Parkett» | Салон дверей и напольных пок",
+      "url": "https://dveriparkett.ru/",
+      "check_form": true,
+      "ok": true,
+      "code": 200,
+      "ms": 1407,
+      "ssl_days": 43,
+      "reason": "OK"
+    },
+    {
+      "name": "Интернет магазин входных и межкомнатных дверей в",
+      "url": "https://yaroslavl.dveri-tmk.ru/",
+      "check_form": true,
+      "ok": true,
+      "code": 200,
+      "ms": 1810,
+      "ssl_days": 67,
+      "reason": "OK"
+    },
+    {
+      "name": "Купить двери в Ярославле: каталог и цены",
+      "url": "https://dveriveka76.ru/",
+      "check_form": true,
+      "ok": false,
+      "code": 200,
+      "ms": 1923,
+      "ssl_days": 32,
+      "reason": "Форма заявки (<form>) не найдена"
+    },
+    {
+      "name": "Купить межкомнатные и входные двери в Ярославле ",
+      "url": "https://dveri-optrf.ru/",
+      "check_form": true,
+      "ok": true,
+      "code": 200,
+      "ms": 1409,
+      "ssl_days": 80,
+      "reason": "OK"
+    },
+    {
+      "name": "Двери и мебель в наличии и под заказ. Замер, рас",
+      "url": "https://yaroslavl.alfamart24.ru/",
+      "check_form": true,
+      "ok": true,
+      "code": 200,
+      "ms": 2597,
+      "ssl_days": 90,
+      "reason": "OK"
+    },
+    {
+      "name": "Магазин дверей ROSDOORS — межкомнатные и входные",
+      "url": "https://rosdoors.ru/",
+      "check_form": true,
+      "ok": true,
+      "code": 200,
+      "ms": 3379,
+      "ssl_days": 55,
+      "reason": "OK"
     }
   ]
 }

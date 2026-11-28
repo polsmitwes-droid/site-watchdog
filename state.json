@@ -4,11 +4,6 @@
     "down_since": 1795867828,
     "ssl_warn_date": ""
   },
-  "https://cozy-studio-salon.ru/": {
-    "ok": false,
-    "down_since": 1795867828,
-    "ssl_warn_date": ""
-  },
   "https://ivanovo.barbarossa.top/": {
     "ok": false,
     "down_since": 1795867828,
@@ -105,8 +100,8 @@
     "ssl_warn_date": "2026-11-28"
   },
   "https://ivanovo.shinservice.ru/": {
-    "ok": false,
-    "down_since": 1795867828,
+    "ok": true,
+    "down_since": null,
     "ssl_warn_date": ""
   },
   "https://mnc101.ru/": {
@@ -152,6 +147,46 @@
   "https://www.32top.ru/": {
     "ok": false,
     "down_since": 1795867828,
+    "ssl_warn_date": ""
+  },
+  "https://yaroslavl.dveripark.ru/": {
+    "ok": true,
+    "down_since": null,
+    "ssl_warn_date": ""
+  },
+  "https://yaroslavl.aurum-doors.ru/": {
+    "ok": true,
+    "down_since": null,
+    "ssl_warn_date": ""
+  },
+  "https://dveriparkett.ru/": {
+    "ok": true,
+    "down_since": null,
+    "ssl_warn_date": ""
+  },
+  "https://yaroslavl.dveri-tmk.ru/": {
+    "ok": true,
+    "down_since": null,
+    "ssl_warn_date": ""
+  },
+  "https://dveriveka76.ru/": {
+    "ok": false,
+    "down_since": 1795872571,
+    "ssl_warn_date": ""
+  },
+  "https://dveri-optrf.ru/": {
+    "ok": true,
+    "down_since": null,
+    "ssl_warn_date": ""
+  },
+  "https://yaroslavl.alfamart24.ru/": {
+    "ok": true,
+    "down_since": null,
+    "ssl_warn_date": ""
+  },
+  "https://rosdoors.ru/": {
+    "ok": true,
+    "down_since": null,
     "ssl_warn_date": ""
   }
 }
