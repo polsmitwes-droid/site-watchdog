@@ -15,8 +15,8 @@
     "ssl_warn_date": ""
   },
   "https://izoomphoto.ru/": {
-    "ok": false,
-    "down_since": 1795916738,
+    "ok": true,
+    "down_since": null,
     "ssl_warn_date": ""
   },
   "https://be-stretch.online/": {
@@ -70,8 +70,8 @@
     "ssl_warn_date": ""
   },
   "https://eurodomstroy37.ru/": {
-    "ok": false,
-    "down_since": 1795916738,
+    "ok": true,
+    "down_since": null,
     "ssl_warn_date": ""
   },
   "https://rus-buket.ru/": {
