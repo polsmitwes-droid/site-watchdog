@@ -125,8 +125,8 @@
     "ssl_warn_date": ""
   },
   "https://avtomotors37.ru/": {
-    "ok": true,
-    "down_since": null,
+    "ok": false,
+    "down_since": 1795973533,
     "ssl_warn_date": ""
   },
   "https://automotors37.ru/": {
