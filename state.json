@@ -57,7 +57,7 @@
   "https://www.alleyadoma.ru/": {
     "ok": true,
     "down_since": null,
-    "ssl_warn_date": "2026-11-28"
+    "ssl_warn_date": "2026-11-29"
   },
   "https://ivanovo.potolochnik24.ru/": {
     "ok": true,
@@ -97,11 +97,11 @@
   "https://uborka37.com/": {
     "ok": true,
     "down_since": null,
-    "ssl_warn_date": "2026-11-28"
+    "ssl_warn_date": "2026-11-29"
   },
   "https://ivanovo.shinservice.ru/": {
-    "ok": false,
-    "down_since": 1795875726,
+    "ok": true,
+    "down_since": null,
     "ssl_warn_date": ""
   },
   "https://mnc101.ru/": {
@@ -140,8 +140,8 @@
     "ssl_warn_date": ""
   },
   "https://kraneksstom.ru/": {
-    "ok": false,
-    "down_since": 1795893883,
+    "ok": true,
+    "down_since": null,
     "ssl_warn_date": ""
   },
   "https://www.32top.ru/": {
@@ -150,8 +150,8 @@
     "ssl_warn_date": ""
   },
   "https://yaroslavl.dveripark.ru/": {
-    "ok": true,
-    "down_since": null,
+    "ok": false,
+    "down_since": 1795910810,
     "ssl_warn_date": ""
   },
   "https://yaroslavl.aurum-doors.ru/": {
