@@ -15,8 +15,8 @@
     "ssl_warn_date": ""
   },
   "https://izoomphoto.ru/": {
-    "ok": true,
-    "down_since": null,
+    "ok": false,
+    "down_since": 1795916738,
     "ssl_warn_date": ""
   },
   "https://be-stretch.online/": {
@@ -70,8 +70,8 @@
     "ssl_warn_date": ""
   },
   "https://eurodomstroy37.ru/": {
-    "ok": true,
-    "down_since": null,
+    "ok": false,
+    "down_since": 1795916738,
     "ssl_warn_date": ""
   },
   "https://rus-buket.ru/": {
@@ -100,8 +100,8 @@
     "ssl_warn_date": "2026-11-29"
   },
   "https://ivanovo.shinservice.ru/": {
-    "ok": true,
-    "down_since": null,
+    "ok": false,
+    "down_since": 1795916738,
     "ssl_warn_date": ""
   },
   "https://mnc101.ru/": {
@@ -150,8 +150,8 @@
     "ssl_warn_date": ""
   },
   "https://yaroslavl.dveripark.ru/": {
-    "ok": false,
-    "down_since": 1795910810,
+    "ok": true,
+    "down_since": null,
     "ssl_warn_date": ""
   },
   "https://yaroslavl.aurum-doors.ru/": {
