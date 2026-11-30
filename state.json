@@ -165,8 +165,8 @@
     "ssl_warn_date": ""
   },
   "https://yaroslavl.dveri-tmk.ru/": {
-    "ok": false,
-    "down_since": 1796009422,
+    "ok": true,
+    "down_since": null,
     "ssl_warn_date": ""
   },
   "https://dveriveka76.ru/": {
