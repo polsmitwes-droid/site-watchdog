@@ -180,8 +180,8 @@
     "ssl_warn_date": ""
   },
   "https://yaroslavl.alfamart24.ru/": {
-    "ok": true,
-    "down_since": null,
+    "ok": false,
+    "down_since": 1796146818,
     "ssl_warn_date": ""
   },
   "https://rosdoors.ru/": {
