@@ -100,8 +100,8 @@
     "ssl_warn_date": "2026-11-30"
   },
   "https://ivanovo.shinservice.ru/": {
-    "ok": true,
-    "down_since": null,
+    "ok": false,
+    "down_since": 1796190970,
     "ssl_warn_date": ""
   },
   "https://mnc101.ru/": {
@@ -150,8 +150,8 @@
     "ssl_warn_date": ""
   },
   "https://yaroslavl.dveripark.ru/": {
-    "ok": false,
-    "down_since": 1796183226,
+    "ok": true,
+    "down_since": null,
     "ssl_warn_date": ""
   },
   "https://yaroslavl.aurum-doors.ru/": {
