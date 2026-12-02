@@ -57,7 +57,7 @@
   "https://www.alleyadoma.ru/": {
     "ok": true,
     "down_since": null,
-    "ssl_warn_date": "2026-12-01"
+    "ssl_warn_date": "2026-12-02"
   },
   "https://ivanovo.potolochnik24.ru/": {
     "ok": true,
@@ -95,8 +95,8 @@
     "ssl_warn_date": ""
   },
   "https://uborka37.com/": {
-    "ok": false,
-    "down_since": 1796167859,
+    "ok": true,
+    "down_since": null,
     "ssl_warn_date": "2026-11-30"
   },
   "https://ivanovo.shinservice.ru/": {
