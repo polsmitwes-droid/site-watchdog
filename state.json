@@ -57,7 +57,7 @@
   "https://www.alleyadoma.ru/": {
     "ok": true,
     "down_since": null,
-    "ssl_warn_date": "2026-12-02"
+    "ssl_warn_date": "2026-12-03"
   },
   "https://ivanovo.potolochnik24.ru/": {
     "ok": true,
@@ -185,8 +185,8 @@
     "ssl_warn_date": ""
   },
   "https://rosdoors.ru/": {
-    "ok": true,
-    "down_since": null,
+    "ok": false,
+    "down_since": 1796278376,
     "ssl_warn_date": ""
   }
 }
