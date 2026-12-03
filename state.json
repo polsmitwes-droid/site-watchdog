@@ -27,7 +27,7 @@
   "https://stretchli.ru/": {
     "ok": false,
     "down_since": 1795867828,
-    "ssl_warn_date": ""
+    "ssl_warn_date": "2026-12-03"
   },
   "https://glavdor37.ru/": {
     "ok": true,
@@ -120,8 +120,8 @@
     "ssl_warn_date": ""
   },
   "https://vsesrv.ru/": {
-    "ok": true,
-    "down_since": null,
+    "ok": false,
+    "down_since": 1796322277,
     "ssl_warn_date": ""
   },
   "https://avtomotors37.ru/": {
@@ -140,8 +140,8 @@
     "ssl_warn_date": ""
   },
   "https://kraneksstom.ru/": {
-    "ok": false,
-    "down_since": 1796314622,
+    "ok": true,
+    "down_since": null,
     "ssl_warn_date": ""
   },
   "https://www.32top.ru/": {
