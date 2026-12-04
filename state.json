@@ -20,8 +20,8 @@
     "ssl_warn_date": ""
   },
   "https://be-stretch.online/": {
-    "ok": false,
-    "down_since": 1796381203,
+    "ok": true,
+    "down_since": null,
     "ssl_warn_date": ""
   },
   "https://stretchli.ru/": {
