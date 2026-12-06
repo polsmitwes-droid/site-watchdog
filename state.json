@@ -55,8 +55,8 @@
     "ssl_warn_date": ""
   },
   "https://www.alleyadoma.ru/": {
-    "ok": true,
-    "down_since": null,
+    "ok": false,
+    "down_since": 1796538113,
     "ssl_warn_date": "2026-12-06"
   },
   "https://ivanovo.potolochnik24.ru/": {
@@ -140,8 +140,8 @@
     "ssl_warn_date": ""
   },
   "https://kraneksstom.ru/": {
-    "ok": false,
-    "down_since": 1796527145,
+    "ok": true,
+    "down_since": null,
     "ssl_warn_date": ""
   },
   "https://www.32top.ru/": {
