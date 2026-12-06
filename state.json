@@ -55,8 +55,8 @@
     "ssl_warn_date": ""
   },
   "https://www.alleyadoma.ru/": {
-    "ok": false,
-    "down_since": 1796538113,
+    "ok": true,
+    "down_since": null,
     "ssl_warn_date": "2026-12-06"
   },
   "https://ivanovo.potolochnik24.ru/": {
