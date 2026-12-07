@@ -10,8 +10,8 @@
     "ssl_warn_date": ""
   },
   "https://ivanovo.big-bro.pro/": {
-    "ok": false,
-    "down_since": 1796657771,
+    "ok": true,
+    "down_since": null,
     "ssl_warn_date": ""
   },
   "https://izoomphoto.ru/": {
@@ -100,8 +100,8 @@
     "ssl_warn_date": "2026-11-30"
   },
   "https://ivanovo.shinservice.ru/": {
-    "ok": true,
-    "down_since": null,
+    "ok": false,
+    "down_since": 1796662272,
     "ssl_warn_date": ""
   },
   "https://mnc101.ru/": {
@@ -115,18 +115,18 @@
     "ssl_warn_date": ""
   },
   "https://ivanovo.kolobox.ru/": {
-    "ok": false,
-    "down_since": 1796657771,
+    "ok": true,
+    "down_since": null,
     "ssl_warn_date": ""
   },
   "https://vsesrv.ru/": {
-    "ok": false,
-    "down_since": 1796657771,
+    "ok": true,
+    "down_since": null,
     "ssl_warn_date": ""
   },
   "https://avtomotors37.ru/": {
-    "ok": false,
-    "down_since": 1796657771,
+    "ok": true,
+    "down_since": null,
     "ssl_warn_date": ""
   },
   "https://automotors37.ru/": {
@@ -140,8 +140,8 @@
     "ssl_warn_date": ""
   },
   "https://kraneksstom.ru/": {
-    "ok": false,
-    "down_since": 1796657771,
+    "ok": true,
+    "down_since": null,
     "ssl_warn_date": ""
   },
   "https://www.32top.ru/": {
@@ -150,8 +150,8 @@
     "ssl_warn_date": ""
   },
   "https://yaroslavl.dveripark.ru/": {
-    "ok": false,
-    "down_since": 1796657771,
+    "ok": true,
+    "down_since": null,
     "ssl_warn_date": ""
   },
   "https://yaroslavl.aurum-doors.ru/": {
@@ -165,8 +165,8 @@
     "ssl_warn_date": ""
   },
   "https://yaroslavl.dveri-tmk.ru/": {
-    "ok": false,
-    "down_since": 1796657771,
+    "ok": true,
+    "down_since": null,
     "ssl_warn_date": ""
   },
   "https://dveriveka76.ru/": {
