@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 04:45 UTC",
+  "updated_at": "2026-12-07 05:57 UTC",
   "sites": [
     {
       "name": "BeautyMak",
@@ -7,7 +7,7 @@
       "check_form": true,
       "ok": false,
       "code": 0,
-      "ms": 315,
+      "ms": 266,
       "ssl_days": null,
       "reason": "<urlopen error [Errno -2] Name or service not known>"
     },
@@ -17,7 +17,7 @@
       "check_form": true,
       "ok": false,
       "code": 200,
-      "ms": 2406,
+      "ms": 2365,
       "ssl_days": 59,
       "reason": "Форма заявки (<form>) не найдена"
     },
@@ -27,7 +27,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 1417,
+      "ms": 1722,
       "ssl_days": 88,
       "reason": "OK"
     },
@@ -37,7 +37,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 1693,
+      "ms": 2041,
       "ssl_days": 56,
       "reason": "OK"
     },
@@ -47,8 +47,8 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 1240,
-      "ssl_days": 17,
+      "ms": 1637,
+      "ssl_days": 16,
       "reason": "OK"
     },
     {
@@ -57,7 +57,7 @@
       "check_form": true,
       "ok": false,
       "code": 200,
-      "ms": 1612,
+      "ms": 1667,
       "ssl_days": 11,
       "reason": "Форма заявки (<form>) не найдена"
     },
@@ -67,7 +67,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 2194,
+      "ms": 2758,
       "ssl_days": 49,
       "reason": "OK"
     },
@@ -77,7 +77,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 2056,
+      "ms": 2100,
       "ssl_days": 71,
       "reason": "OK"
     },
@@ -87,7 +87,7 @@
       "check_form": true,
       "ok": false,
       "code": 200,
-      "ms": 2457,
+      "ms": 2469,
       "ssl_days": 65,
       "reason": "Форма заявки (<form>) не найдена"
     },
@@ -97,7 +97,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 1876,
+      "ms": 2030,
       "ssl_days": 64,
       "reason": "OK"
     },
@@ -107,7 +107,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 1678,
+      "ms": 2192,
       "ssl_days": 34,
       "reason": "OK"
     },
@@ -117,8 +117,8 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 2762,
-      "ssl_days": 3,
+      "ms": 3023,
+      "ssl_days": 80,
       "reason": "OK"
     },
     {
@@ -127,7 +127,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 1358,
+      "ms": 1424,
       "ssl_days": 61,
       "reason": "OK"
     },
@@ -137,8 +137,8 @@
       "check_form": true,
       "ok": false,
       "code": 200,
-      "ms": 2614,
-      "ssl_days": 66,
+      "ms": 2609,
+      "ssl_days": 65,
       "reason": "Форма заявки (<form>) не найдена"
     },
     {
@@ -147,7 +147,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 1392,
+      "ms": 1698,
       "ssl_days": 15,
       "reason": "OK"
     },
@@ -157,7 +157,7 @@
       "check_form": true,
       "ok": false,
       "code": 200,
-      "ms": 2416,
+      "ms": 2335,
       "ssl_days": 123,
       "reason": "Форма заявки (<form>) не найдена"
     },
@@ -167,7 +167,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 1478,
+      "ms": 1605,
       "ssl_days": 34,
       "reason": "OK"
     },
@@ -177,7 +177,7 @@
       "check_form": true,
       "ok": false,
       "code": 200,
-      "ms": 1457,
+      "ms": 1716,
       "ssl_days": 30,
       "reason": "Форма заявки (<form>) не найдена"
     },
@@ -187,8 +187,8 @@
       "check_form": true,
       "ok": false,
       "code": 200,
-      "ms": 2501,
-      "ssl_days": 62,
+      "ms": 2961,
+      "ssl_days": 61,
       "reason": "Форма заявки (<form>) не найдена"
     },
     {
@@ -197,7 +197,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 2094,
+      "ms": 2410,
       "ssl_days": 86,
       "reason": "OK"
     },
@@ -207,7 +207,7 @@
       "check_form": true,
       "ok": false,
       "code": 0,
-      "ms": 3121,
+      "ms": 2554,
       "ssl_days": 66,
       "reason": "HTTP Error 468: "
     },
@@ -217,7 +217,7 @@
       "check_form": true,
       "ok": false,
       "code": 200,
-      "ms": 1576,
+      "ms": 1743,
       "ssl_days": 74,
       "reason": "Форма заявки (<form>) не найдена"
     },
@@ -227,7 +227,7 @@
       "check_form": true,
       "ok": false,
       "code": 0,
-      "ms": 1009,
+      "ms": 1378,
       "ssl_days": 68,
       "reason": "HTTP Error 429: Too Many Requests"
     },
@@ -237,7 +237,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 2771,
+      "ms": 2484,
       "ssl_days": 92,
       "reason": "OK"
     },
@@ -247,7 +247,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 1809,
+      "ms": 2423,
       "ssl_days": 63,
       "reason": "OK"
     },
@@ -257,7 +257,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 2233,
+      "ms": 1718,
       "ssl_days": 84,
       "reason": "OK"
     },
@@ -267,7 +267,7 @@
       "check_form": true,
       "ok": false,
       "code": 200,
-      "ms": 2269,
+      "ms": 2675,
       "ssl_days": 73,
       "reason": "Форма заявки (<form>) не найдена"
     },
@@ -277,7 +277,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 1409,
+      "ms": 1457,
       "ssl_days": 76,
       "reason": "OK"
     },
@@ -287,7 +287,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 2915,
+      "ms": 2523,
       "ssl_days": 70,
       "reason": "OK"
     },
@@ -297,7 +297,7 @@
       "check_form": true,
       "ok": false,
       "code": 200,
-      "ms": 2464,
+      "ms": 2615,
       "ssl_days": 28,
       "reason": "Форма заявки (<form>) не найдена"
     },
@@ -307,8 +307,8 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 1294,
-      "ssl_days": 185,
+      "ms": 1314,
+      "ssl_days": 184,
       "reason": "OK"
     },
     {
@@ -317,7 +317,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 1299,
+      "ms": 1503,
       "ssl_days": 76,
       "reason": "OK"
     },
@@ -327,7 +327,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 2056,
+      "ms": 2360,
       "ssl_days": 34,
       "reason": "OK"
     },
@@ -337,7 +337,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 2385,
+      "ms": 3411,
       "ssl_days": 59,
       "reason": "OK"
     },
@@ -347,7 +347,7 @@
       "check_form": true,
       "ok": false,
       "code": 200,
-      "ms": 2504,
+      "ms": 2400,
       "ssl_days": 24,
       "reason": "Форма заявки (<form>) не найдена"
     },
@@ -357,7 +357,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 1599,
+      "ms": 1990,
       "ssl_days": 71,
       "reason": "OK"
     },
@@ -367,7 +367,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 3189,
+      "ms": 3635,
       "ssl_days": 82,
       "reason": "OK"
     },
@@ -377,8 +377,8 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 2676,
-      "ssl_days": 47,
+      "ms": 2650,
+      "ssl_days": 46,
       "reason": "OK"
     }
   ]
