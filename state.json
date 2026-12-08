@@ -95,8 +95,8 @@
     "ssl_warn_date": ""
   },
   "https://uborka37.com/": {
-    "ok": false,
-    "down_since": 1796762507,
+    "ok": true,
+    "down_since": null,
     "ssl_warn_date": "2026-11-30"
   },
   "https://ivanovo.shinservice.ru/": {
@@ -180,8 +180,8 @@
     "ssl_warn_date": ""
   },
   "https://yaroslavl.alfamart24.ru/": {
-    "ok": false,
-    "down_since": 1796762507,
+    "ok": true,
+    "down_since": null,
     "ssl_warn_date": ""
   },
   "https://rosdoors.ru/": {
