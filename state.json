@@ -22,7 +22,7 @@
   "https://be-stretch.online/": {
     "ok": true,
     "down_since": null,
-    "ssl_warn_date": ""
+    "ssl_warn_date": "2026-12-09"
   },
   "https://stretchli.ru/": {
     "ok": false,
@@ -140,8 +140,8 @@
     "ssl_warn_date": ""
   },
   "https://kraneksstom.ru/": {
-    "ok": true,
-    "down_since": null,
+    "ok": false,
+    "down_since": 1796793360,
     "ssl_warn_date": ""
   },
   "https://www.32top.ru/": {
@@ -180,8 +180,8 @@
     "ssl_warn_date": ""
   },
   "https://yaroslavl.alfamart24.ru/": {
-    "ok": true,
-    "down_since": null,
+    "ok": false,
+    "down_since": 1796793360,
     "ssl_warn_date": ""
   },
   "https://rosdoors.ru/": {
