@@ -22,12 +22,12 @@
   "https://be-stretch.online/": {
     "ok": true,
     "down_since": null,
-    "ssl_warn_date": "2026-12-10"
+    "ssl_warn_date": "2026-12-11"
   },
   "https://stretchli.ru/": {
     "ok": false,
     "down_since": 1795867828,
-    "ssl_warn_date": "2026-12-10"
+    "ssl_warn_date": "2026-12-11"
   },
   "https://glavdor37.ru/": {
     "ok": true,
@@ -55,8 +55,8 @@
     "ssl_warn_date": ""
   },
   "https://www.alleyadoma.ru/": {
-    "ok": true,
-    "down_since": null,
+    "ok": false,
+    "down_since": 1796982522,
     "ssl_warn_date": "2026-12-10"
   },
   "https://ivanovo.potolochnik24.ru/": {
@@ -72,7 +72,7 @@
   "https://eurodomstroy37.ru/": {
     "ok": true,
     "down_since": null,
-    "ssl_warn_date": "2026-12-10"
+    "ssl_warn_date": "2026-12-11"
   },
   "https://rus-buket.ru/": {
     "ok": false,
@@ -135,13 +135,13 @@
     "ssl_warn_date": ""
   },
   "https://meddoclab.ru/": {
-    "ok": true,
-    "down_since": null,
+    "ok": false,
+    "down_since": 1796982522,
     "ssl_warn_date": ""
   },
   "https://kraneksstom.ru/": {
-    "ok": true,
-    "down_since": null,
+    "ok": false,
+    "down_since": 1796982522,
     "ssl_warn_date": ""
   },
   "https://www.32top.ru/": {
@@ -180,8 +180,8 @@
     "ssl_warn_date": ""
   },
   "https://yaroslavl.alfamart24.ru/": {
-    "ok": false,
-    "down_since": 1796929464,
+    "ok": true,
+    "down_since": null,
     "ssl_warn_date": ""
   },
   "https://rosdoors.ru/": {
