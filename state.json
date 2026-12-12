@@ -22,7 +22,7 @@
   "https://be-stretch.online/": {
     "ok": true,
     "down_since": null,
-    "ssl_warn_date": "2026-12-11"
+    "ssl_warn_date": "2026-12-12"
   },
   "https://stretchli.ru/": {
     "ok": false,
@@ -72,7 +72,7 @@
   "https://eurodomstroy37.ru/": {
     "ok": true,
     "down_since": null,
-    "ssl_warn_date": "2026-12-11"
+    "ssl_warn_date": "2026-12-12"
   },
   "https://rus-buket.ru/": {
     "ok": false,
