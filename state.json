@@ -150,8 +150,8 @@
     "ssl_warn_date": "2026-12-21"
   },
   "https://yaroslavl.dveripark.ru/": {
-    "ok": true,
-    "down_since": null,
+    "ok": false,
+    "down_since": 1797832731,
     "ssl_warn_date": ""
   },
   "https://yaroslavl.aurum-doors.ru/": {
