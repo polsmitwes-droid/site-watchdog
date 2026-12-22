@@ -20,8 +20,8 @@
     "ssl_warn_date": ""
   },
   "https://be-stretch.online/": {
-    "ok": true,
-    "down_since": null,
+    "ok": false,
+    "down_since": 1797961609,
     "ssl_warn_date": "2026-12-17"
   },
   "https://stretchli.ru/": {
@@ -95,8 +95,8 @@
     "ssl_warn_date": ""
   },
   "https://uborka37.com/": {
-    "ok": false,
-    "down_since": 1797890989,
+    "ok": true,
+    "down_since": null,
     "ssl_warn_date": "2026-11-30"
   },
   "https://ivanovo.shinservice.ru/": {
