@@ -172,7 +172,7 @@
   "https://dveriveka76.ru/": {
     "ok": false,
     "down_since": 1795872571,
-    "ssl_warn_date": "2026-12-23"
+    "ssl_warn_date": "2026-12-24"
   },
   "https://dveri-optrf.ru/": {
     "ok": true,
@@ -185,8 +185,8 @@
     "ssl_warn_date": ""
   },
   "https://rosdoors.ru/": {
-    "ok": false,
-    "down_since": 1798045007,
+    "ok": true,
+    "down_since": null,
     "ssl_warn_date": ""
   }
 }
