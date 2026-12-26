@@ -82,7 +82,7 @@
   "https://cvety-sezony.ru/": {
     "ok": true,
     "down_since": null,
-    "ssl_warn_date": ""
+    "ssl_warn_date": "2026-12-26"
   },
   "https://stvolygin.com/": {
     "ok": false,
