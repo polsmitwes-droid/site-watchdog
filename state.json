@@ -20,8 +20,8 @@
     "ssl_warn_date": ""
   },
   "https://be-stretch.online/": {
-    "ok": true,
-    "down_since": null,
+    "ok": false,
+    "down_since": 1798337230,
     "ssl_warn_date": "2026-12-17"
   },
   "https://stretchli.ru/": {
@@ -82,7 +82,7 @@
   "https://cvety-sezony.ru/": {
     "ok": true,
     "down_since": null,
-    "ssl_warn_date": "2026-12-26"
+    "ssl_warn_date": "2026-12-27"
   },
   "https://stvolygin.com/": {
     "ok": false,
@@ -100,8 +100,8 @@
     "ssl_warn_date": "2026-11-30"
   },
   "https://ivanovo.shinservice.ru/": {
-    "ok": true,
-    "down_since": null,
+    "ok": false,
+    "down_since": 1798337230,
     "ssl_warn_date": ""
   },
   "https://mnc101.ru/": {
