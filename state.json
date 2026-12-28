@@ -20,8 +20,8 @@
     "ssl_warn_date": ""
   },
   "https://be-stretch.online/": {
-    "ok": false,
-    "down_since": 1798337230,
+    "ok": true,
+    "down_since": null,
     "ssl_warn_date": "2026-12-17"
   },
   "https://stretchli.ru/": {
@@ -95,8 +95,8 @@
     "ssl_warn_date": ""
   },
   "https://uborka37.com/": {
-    "ok": true,
-    "down_since": null,
+    "ok": false,
+    "down_since": 1798480756,
     "ssl_warn_date": "2026-11-30"
   },
   "https://ivanovo.shinservice.ru/": {
@@ -165,8 +165,8 @@
     "ssl_warn_date": ""
   },
   "https://yaroslavl.dveri-tmk.ru/": {
-    "ok": true,
-    "down_since": null,
+    "ok": false,
+    "down_since": 1798480756,
     "ssl_warn_date": ""
   },
   "https://dveriveka76.ru/": {
