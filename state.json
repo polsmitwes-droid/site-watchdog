@@ -82,7 +82,7 @@
   "https://cvety-sezony.ru/": {
     "ok": true,
     "down_since": null,
-    "ssl_warn_date": "2026-12-29"
+    "ssl_warn_date": "2026-12-30"
   },
   "https://stvolygin.com/": {
     "ok": false,
@@ -95,8 +95,8 @@
     "ssl_warn_date": ""
   },
   "https://uborka37.com/": {
-    "ok": false,
-    "down_since": 1798583495,
+    "ok": true,
+    "down_since": null,
     "ssl_warn_date": "2026-11-30"
   },
   "https://ivanovo.shinservice.ru/": {
