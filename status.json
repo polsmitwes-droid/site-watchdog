@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 18:36 UTC",
+  "updated_at": "2026-12-31 00:13 UTC",
   "sites": [
     {
       "name": "BeautyMak",
@@ -7,8 +7,8 @@
       "check_form": true,
       "ok": false,
       "code": 200,
-      "ms": 11363,
-      "ssl_days": null,
+      "ms": 1773,
+      "ssl_days": 76,
       "reason": "Форма заявки (<form>) не найдена"
     },
     {
@@ -16,20 +16,20 @@
       "url": "https://ivanovo.barbarossa.top/",
       "check_form": true,
       "ok": false,
-      "code": 200,
-      "ms": 2692,
-      "ssl_days": 35,
-      "reason": "Форма заявки (<form>) не найдена"
+      "code": 0,
+      "ms": 25336,
+      "ssl_days": null,
+      "reason": "<urlopen error timed out>"
     },
     {
       "name": "Big Bro Иваново",
       "url": "https://ivanovo.big-bro.pro/",
       "check_form": true,
-      "ok": true,
-      "code": 200,
-      "ms": 1924,
-      "ssl_days": 64,
-      "reason": "OK"
+      "ok": false,
+      "code": 0,
+      "ms": 25245,
+      "ssl_days": null,
+      "reason": "<urlopen error timed out>"
     },
     {
       "name": "iZoom Photo",
@@ -37,8 +37,8 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 2156,
-      "ssl_days": 33,
+      "ms": 2065,
+      "ssl_days": 32,
       "reason": "OK"
     },
     {
@@ -47,7 +47,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 1686,
+      "ms": 1841,
       "ssl_days": 76,
       "reason": "OK"
     },
@@ -57,7 +57,7 @@
       "check_form": true,
       "ok": false,
       "code": 200,
-      "ms": 2362,
+      "ms": 2160,
       "ssl_days": 70,
       "reason": "Форма заявки (<form>) не найдена"
     },
@@ -67,8 +67,8 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 2798,
-      "ssl_days": 87,
+      "ms": 2154,
+      "ssl_days": 86,
       "reason": "OK"
     },
     {
@@ -77,7 +77,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 2943,
+      "ms": 2039,
       "ssl_days": 47,
       "reason": "OK"
     },
@@ -87,7 +87,7 @@
       "check_form": true,
       "ok": false,
       "code": 200,
-      "ms": 2949,
+      "ms": 2265,
       "ssl_days": 41,
       "reason": "Форма заявки (<form>) не найдена"
     },
@@ -97,7 +97,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 3227,
+      "ms": 2098,
       "ssl_days": 40,
       "reason": "OK"
     },
@@ -105,21 +105,21 @@
       "name": "Двери ОТК",
       "url": "https://dveri-otk.ru/",
       "check_form": true,
-      "ok": true,
-      "code": 200,
-      "ms": 2408,
-      "ssl_days": 71,
-      "reason": "OK"
+      "ok": false,
+      "code": 0,
+      "ms": 25403,
+      "ssl_days": null,
+      "reason": "<urlopen error timed out>"
     },
     {
       "name": "Аллея Дома",
       "url": "https://www.alleyadoma.ru/",
       "check_form": true,
-      "ok": true,
-      "code": 200,
-      "ms": 20840,
-      "ssl_days": 180,
-      "reason": "OK"
+      "ok": false,
+      "code": 0,
+      "ms": 26464,
+      "ssl_days": null,
+      "reason": "<urlopen error timed out>"
     },
     {
       "name": "Потолочник 24 Иваново",
@@ -127,8 +127,8 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 1913,
-      "ssl_days": 38,
+      "ms": 1822,
+      "ssl_days": 37,
       "reason": "OK"
     },
     {
@@ -137,7 +137,7 @@
       "check_form": true,
       "ok": false,
       "code": 200,
-      "ms": 2945,
+      "ms": 2672,
       "ssl_days": 42,
       "reason": "Форма заявки (<form>) не найдена"
     },
@@ -147,7 +147,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 2125,
+      "ms": 2260,
       "ssl_days": 75,
       "reason": "OK"
     },
@@ -157,7 +157,7 @@
       "check_form": true,
       "ok": false,
       "code": 200,
-      "ms": 2778,
+      "ms": 2315,
       "ssl_days": 99,
       "reason": "Форма заявки (<form>) не найдена"
     },
@@ -167,7 +167,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 2034,
+      "ms": 2023,
       "ssl_days": 10,
       "reason": "OK"
     },
@@ -177,7 +177,7 @@
       "check_form": true,
       "ok": false,
       "code": 200,
-      "ms": 2268,
+      "ms": 1760,
       "ssl_days": 67,
       "reason": "Форма заявки (<form>) не найдена"
     },
@@ -186,10 +186,10 @@
       "url": "https://stomformula.com/",
       "check_form": true,
       "ok": false,
-      "code": 200,
-      "ms": 4168,
-      "ssl_days": 38,
-      "reason": "Форма заявки (<form>) не найдена"
+      "code": 0,
+      "ms": 25270,
+      "ssl_days": null,
+      "reason": "<urlopen error timed out>"
     },
     {
       "name": "Уборка 37",
@@ -197,29 +197,29 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 1913,
-      "ssl_days": 63,
+      "ms": 1869,
+      "ssl_days": 62,
       "reason": "OK"
     },
     {
       "name": "ШИНСЕРВИС - интернет-магазин шин, дисков и",
       "url": "https://ivanovo.shinservice.ru/",
       "check_form": true,
-      "ok": false,
-      "code": 0,
-      "ms": 3716,
+      "ok": true,
+      "code": 200,
+      "ms": 4333,
       "ssl_days": 42,
-      "reason": "HTTP Error 468: "
+      "reason": "OK"
     },
     {
       "name": "MNC Service — автосервис в Иваново | ремон",
       "url": "https://mnc101.ru/",
       "check_form": true,
       "ok": false,
-      "code": 200,
-      "ms": 1644,
-      "ssl_days": 76,
-      "reason": "Форма заявки (<form>) не найдена"
+      "code": 0,
+      "ms": 25491,
+      "ssl_days": null,
+      "reason": "<urlopen error timed out>"
     },
     {
       "name": "Автосервис «А-Бренд» в Иваново – ремонт и ",
@@ -227,19 +227,19 @@
       "check_form": true,
       "ok": false,
       "code": 0,
-      "ms": 1517,
-      "ssl_days": 45,
-      "reason": "HTTP Error 429: Too Many Requests"
+      "ms": 25495,
+      "ssl_days": null,
+      "reason": "<urlopen error timed out>"
     },
     {
       "name": "Шины, диски, шиномонтаж в Иванове | IVANOV",
       "url": "https://ivanovo.kolobox.ru/",
       "check_form": true,
-      "ok": true,
-      "code": 200,
-      "ms": 3746,
-      "ssl_days": 69,
-      "reason": "OK"
+      "ok": false,
+      "code": 0,
+      "ms": 25408,
+      "ssl_days": null,
+      "reason": "<urlopen error timed out>"
     },
     {
       "name": "Все Сервисы — Сервисы онлайн",
@@ -247,7 +247,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 2356,
+      "ms": 2079,
       "ssl_days": 39,
       "reason": "OK"
     },
@@ -255,11 +255,11 @@
       "name": "\"AutoMotors\" — автосервис в Иваново. Цены ",
       "url": "https://avtomotors37.ru/",
       "check_form": true,
-      "ok": true,
-      "code": 200,
-      "ms": 2199,
-      "ssl_days": 61,
-      "reason": "OK"
+      "ok": false,
+      "code": 0,
+      "ms": 25388,
+      "ssl_days": null,
+      "reason": "<urlopen error timed out>"
     },
     {
       "name": "Автосервис в Иваново — ремонт и обслуживан",
@@ -267,9 +267,9 @@
       "check_form": true,
       "ok": false,
       "code": 0,
-      "ms": 2624,
-      "ssl_days": 49,
-      "reason": "HTTP Error 429: Too Many Requests"
+      "ms": 25416,
+      "ssl_days": null,
+      "reason": "<urlopen error timed out>"
     },
     {
       "name": "Запись к врачу на прием по телефону в инте",
@@ -277,7 +277,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 1704,
+      "ms": 1557,
       "ssl_days": 52,
       "reason": "OK"
     },
@@ -287,7 +287,7 @@
       "check_form": true,
       "ok": false,
       "code": 0,
-      "ms": 26436,
+      "ms": 25576,
       "ssl_days": null,
       "reason": "<urlopen error timed out>"
     },
@@ -297,7 +297,7 @@
       "check_form": true,
       "ok": false,
       "code": 200,
-      "ms": 2900,
+      "ms": 2550,
       "ssl_days": 185,
       "reason": "Форма заявки (<form>) не найдена"
     },
@@ -307,7 +307,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 1681,
+      "ms": 1522,
       "ssl_days": 161,
       "reason": "OK"
     },
@@ -315,51 +315,51 @@
       "name": "Межкомнатные двери купить в Ярославле с установк",
       "url": "https://yaroslavl.aurum-doors.ru/",
       "check_form": true,
-      "ok": true,
-      "code": 200,
-      "ms": 2112,
-      "ssl_days": 52,
-      "reason": "OK"
+      "ok": false,
+      "code": 0,
+      "ms": 25428,
+      "ssl_days": null,
+      "reason": "<urlopen error timed out>"
     },
     {
       "name": "«Двери & Parkett» | Салон дверей и напольных пок",
       "url": "https://dveriparkett.ru/",
       "check_form": true,
-      "ok": true,
-      "code": 200,
-      "ms": 2576,
-      "ssl_days": 71,
-      "reason": "OK"
+      "ok": false,
+      "code": 0,
+      "ms": 25388,
+      "ssl_days": null,
+      "reason": "<urlopen error timed out>"
     },
     {
       "name": "Интернет магазин входных и межкомнатных дверей в",
       "url": "https://yaroslavl.dveri-tmk.ru/",
       "check_form": true,
-      "ok": true,
-      "code": 200,
-      "ms": 8230,
-      "ssl_days": 35,
-      "reason": "OK"
+      "ok": false,
+      "code": 0,
+      "ms": 25392,
+      "ssl_days": null,
+      "reason": "<urlopen error timed out>"
     },
     {
       "name": "Купить двери в Ярославле: каталог и цены",
       "url": "https://dveriveka76.ru/",
       "check_form": true,
       "ok": false,
-      "code": 200,
-      "ms": 3842,
-      "ssl_days": 84,
-      "reason": "Форма заявки (<form>) не найдена"
+      "code": 0,
+      "ms": 25585,
+      "ssl_days": null,
+      "reason": "<urlopen error timed out>"
     },
     {
       "name": "Купить межкомнатные и входные двери в Ярославле ",
       "url": "https://dveri-optrf.ru/",
       "check_form": true,
-      "ok": true,
-      "code": 200,
-      "ms": 3406,
-      "ssl_days": 48,
-      "reason": "OK"
+      "ok": false,
+      "code": 0,
+      "ms": 25408,
+      "ssl_days": null,
+      "reason": "<urlopen error timed out>"
     },
     {
       "name": "Двери и мебель в наличии и под заказ. Замер, рас",
@@ -367,7 +367,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 19047,
+      "ms": 3420,
       "ssl_days": 58,
       "reason": "OK"
     },
@@ -377,7 +377,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 4213,
+      "ms": 2666,
       "ssl_days": 86,
       "reason": "OK"
     }
