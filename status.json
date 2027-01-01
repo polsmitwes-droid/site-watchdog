@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 17:38 UTC",
+  "updated_at": "2027-01-01 22:59 UTC",
   "sites": [
     {
       "name": "BeautyMak",
@@ -7,7 +7,7 @@
       "check_form": true,
       "ok": false,
       "code": 200,
-      "ms": 1494,
+      "ms": 1408,
       "ssl_days": 74,
       "reason": "Форма заявки (<form>) не найдена"
     },
@@ -17,7 +17,7 @@
       "check_form": true,
       "ok": false,
       "code": 200,
-      "ms": 2600,
+      "ms": 2532,
       "ssl_days": 33,
       "reason": "Форма заявки (<form>) не найдена"
     },
@@ -27,7 +27,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 2048,
+      "ms": 2049,
       "ssl_days": 62,
       "reason": "OK"
     },
@@ -37,7 +37,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 2207,
+      "ms": 2211,
       "ssl_days": 31,
       "reason": "OK"
     },
@@ -47,7 +47,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 1841,
+      "ms": 1883,
       "ssl_days": 74,
       "reason": "OK"
     },
@@ -57,7 +57,7 @@
       "check_form": true,
       "ok": false,
       "code": 200,
-      "ms": 1976,
+      "ms": 2325,
       "ssl_days": 68,
       "reason": "Форма заявки (<form>) не найдена"
     },
@@ -67,8 +67,8 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 3177,
-      "ssl_days": 85,
+      "ms": 2532,
+      "ssl_days": 84,
       "reason": "OK"
     },
     {
@@ -77,7 +77,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 2575,
+      "ms": 2302,
       "ssl_days": 45,
       "reason": "OK"
     },
@@ -87,8 +87,8 @@
       "check_form": true,
       "ok": false,
       "code": 200,
-      "ms": 3001,
-      "ssl_days": 40,
+      "ms": 2739,
+      "ssl_days": 39,
       "reason": "Форма заявки (<form>) не найдена"
     },
     {
@@ -97,7 +97,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 2425,
+      "ms": 2377,
       "ssl_days": 38,
       "reason": "OK"
     },
@@ -107,7 +107,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 3351,
+      "ms": 2870,
       "ssl_days": 69,
       "reason": "OK"
     },
@@ -117,7 +117,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 3452,
+      "ms": 3291,
       "ssl_days": 178,
       "reason": "OK"
     },
@@ -127,8 +127,8 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 1987,
-      "ssl_days": 36,
+      "ms": 1803,
+      "ssl_days": 35,
       "reason": "OK"
     },
     {
@@ -137,7 +137,7 @@
       "check_form": true,
       "ok": false,
       "code": 200,
-      "ms": 3538,
+      "ms": 2832,
       "ssl_days": 40,
       "reason": "Форма заявки (<form>) не найдена"
     },
@@ -147,7 +147,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 2243,
+      "ms": 2082,
       "ssl_days": 73,
       "reason": "OK"
     },
@@ -157,7 +157,7 @@
       "check_form": true,
       "ok": false,
       "code": 200,
-      "ms": 2637,
+      "ms": 3054,
       "ssl_days": 97,
       "reason": "Форма заявки (<form>) не найдена"
     },
@@ -167,7 +167,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 2401,
+      "ms": 1812,
       "ssl_days": 8,
       "reason": "OK"
     },
@@ -177,7 +177,7 @@
       "check_form": true,
       "ok": false,
       "code": 200,
-      "ms": 2071,
+      "ms": 1967,
       "ssl_days": 65,
       "reason": "Форма заявки (<form>) не найдена"
     },
@@ -187,7 +187,7 @@
       "check_form": true,
       "ok": false,
       "code": 200,
-      "ms": 4140,
+      "ms": 3503,
       "ssl_days": 36,
       "reason": "Форма заявки (<form>) не найдена"
     },
@@ -195,11 +195,11 @@
       "name": "Уборка 37",
       "url": "https://uborka37.com/",
       "check_form": true,
-      "ok": false,
-      "code": 0,
-      "ms": 1591,
-      "ssl_days": 61,
-      "reason": "HTTP Error 503: Service Unavailable"
+      "ok": true,
+      "code": 200,
+      "ms": 2684,
+      "ssl_days": 60,
+      "reason": "OK"
     },
     {
       "name": "ШИНСЕРВИС - интернет-магазин шин, дисков и",
@@ -207,7 +207,7 @@
       "check_form": true,
       "ok": false,
       "code": 0,
-      "ms": 2631,
+      "ms": 3186,
       "ssl_days": 40,
       "reason": "HTTP Error 468: "
     },
@@ -217,8 +217,8 @@
       "check_form": true,
       "ok": false,
       "code": 200,
-      "ms": 2255,
-      "ssl_days": 75,
+      "ms": 1958,
+      "ssl_days": 74,
       "reason": "Форма заявки (<form>) не найдена"
     },
     {
@@ -227,8 +227,8 @@
       "check_form": true,
       "ok": false,
       "code": 0,
-      "ms": 2053,
-      "ssl_days": 43,
+      "ms": 1615,
+      "ssl_days": 42,
       "reason": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -237,8 +237,8 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 3045,
-      "ssl_days": 67,
+      "ms": 2150,
+      "ssl_days": 66,
       "reason": "OK"
     },
     {
@@ -247,7 +247,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 3108,
+      "ms": 2428,
       "ssl_days": 37,
       "reason": "OK"
     },
@@ -257,7 +257,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 1633,
+      "ms": 2259,
       "ssl_days": 59,
       "reason": "OK"
     },
@@ -267,7 +267,7 @@
       "check_form": true,
       "ok": false,
       "code": 0,
-      "ms": 2703,
+      "ms": 2456,
       "ssl_days": 47,
       "reason": "HTTP Error 429: Too Many Requests"
     },
@@ -277,7 +277,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 3095,
+      "ms": 1964,
       "ssl_days": 88,
       "reason": "OK"
     },
@@ -287,7 +287,7 @@
       "check_form": true,
       "ok": false,
       "code": 0,
-      "ms": 26858,
+      "ms": 25664,
       "ssl_days": null,
       "reason": "<urlopen error timed out>"
     },
@@ -297,7 +297,7 @@
       "check_form": true,
       "ok": false,
       "code": 200,
-      "ms": 3217,
+      "ms": 2995,
       "ssl_days": 183,
       "reason": "Форма заявки (<form>) не найдена"
     },
@@ -307,7 +307,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 1505,
+      "ms": 1370,
       "ssl_days": 159,
       "reason": "OK"
     },
@@ -317,7 +317,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 2073,
+      "ms": 2044,
       "ssl_days": 50,
       "reason": "OK"
     },
@@ -327,7 +327,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 2725,
+      "ms": 2404,
       "ssl_days": 69,
       "reason": "OK"
     },
@@ -337,7 +337,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 4035,
+      "ms": 3812,
       "ssl_days": 33,
       "reason": "OK"
     },
@@ -347,7 +347,7 @@
       "check_form": true,
       "ok": false,
       "code": 200,
-      "ms": 3545,
+      "ms": 3262,
       "ssl_days": 82,
       "reason": "Форма заявки (<form>) не найдена"
     },
@@ -357,7 +357,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 2285,
+      "ms": 3565,
       "ssl_days": 46,
       "reason": "OK"
     },
@@ -367,7 +367,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 9156,
+      "ms": 4238,
       "ssl_days": 56,
       "reason": "OK"
     },
@@ -377,7 +377,7 @@
       "check_form": true,
       "ok": true,
       "code": 200,
-      "ms": 4382,
+      "ms": 14398,
       "ssl_days": 84,
       "reason": "OK"
     }
